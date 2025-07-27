@@ -1,6 +1,6 @@
 Welcome to the Qt_2D_Game wiki!
 # Qt_2D_Game文档
-![image-20250725220853134](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/screenshot.png)
+![image-20250725220853134](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/screenshot.png)
 
 ---
 
@@ -36,8 +36,8 @@ Welcome to the Qt_2D_Game wiki!
 
 ### 需求点2：多种地形（15%）
 
-- 地图含不同高度的平台![rock](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Maps/Battlefield/rock.png)，可以在平台上跳跃、移 动。
-- 草地![grass](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Maps/Battlefield/grass.png)可以在其中**蹲下隐身**，冰块<img src="https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Maps/Battlefield/Ice_block.png" alt="Ice_block" style="zoom:67%;" />会有**100%移速加成**。
+- 地图含不同高度的平台![rock](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Maps/Battlefield/rock.png)，可以在平台上跳跃、移 动。
+- 草地![grass](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Maps/Battlefield/grass.png)可以在其中**蹲下隐身**，冰块<img src="https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Maps/Battlefield/Ice_block.png" alt="Ice_block" style="zoom:67%;" />会有**100%移速加成**。
 
 ### 需求点3：生命值系统（10%）
 
@@ -51,23 +51,23 @@ Welcome to the Qt_2D_Game wiki!
 
 ### 需求点5：武器系统（20%）
 
-- [x] 拳头<img src="https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Armors/OldShirt/BotW_Old_Shirt_Icon.png" alt="BotW_Old_Shirt_Icon" style="zoom:33%;" />：近战武器，朝角色面向方向进行攻击，造成5伤害。需要拳头位置在对方身上，无武器装备时使用拳头进行攻击。判定规则是手在对方的人物模型内。
+- [x] 拳头<img src="https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Armors/OldShirt/BotW_Old_Shirt_Icon.png" alt="BotW_Old_Shirt_Icon" style="zoom:33%;" />：近战武器，朝角色面向方向进行攻击，造成5伤害。需要拳头位置在对方身上，无武器装备时使用拳头进行攻击。判定规则是手在对方的人物模型内。
 
-- [x] 小刀<img src="https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Weapon/knife.png" alt="knife" style="zoom:150%;" />：近战武器，朝角色面向方向进行攻击，造成20伤害。可以被锁子甲减免50%。
+- [x] 小刀<img src="https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Weapon/knife.png" alt="knife" style="zoom:150%;" />：近战武器，朝角色面向方向进行攻击，造成20伤害。可以被锁子甲减免50%。
 
-- [x] 实心球![ball](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Weapon/ball.png)：投掷武器，朝角色面向方向做一个斜抛运动，如果撞击到对方则对对方产生伤害。每个实心球只有一次使用次数，造成30伤害不可以被任何护甲减免。
+- [x] 实心球![ball](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Weapon/ball.png)：投掷武器，朝角色面向方向做一个斜抛运动，如果撞击到对方则对对方产生伤害。每个实心球只有一次使用次数，造成30伤害不可以被任何护甲减免。
 
-- [x] 手枪（pistol.h）![pistol](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Weapon/pistol.png)：远程武器。伤害中等，射速中等，子弹速度中等，子弹12发。
+- [x] 手枪（pistol.h）![pistol](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Weapon/pistol.png)：远程武器。伤害中等，射速中等，子弹速度中等，子弹12发。
 
-- [x] 步枪（submachine.h）![submachine](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Weapon/submachine.png)：远程武器，步枪伤害较小，射击间隔较短，子弹30发。
+- [x] 步枪（submachine.h）![submachine](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Weapon/submachine.png)：远程武器，步枪伤害较小，射击间隔较短，子弹30发。
 
-- [x] 狙击枪（shotgun.h）![shotgun](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Weapon/shotgun.png)：远程武器，狙击枪拥有的子弹数为6发，狙击枪拥有射击间隔且间隔较长。
+- [x] 狙击枪（shotgun.h）![shotgun](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Weapon/shotgun.png)：远程武器，狙击枪拥有的子弹数为6发，狙击枪拥有射击间隔且间隔较长。
 
 ### 需求点6：掉落装备（10%）
 
-- [x] 绷带![bandage](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Med/bandage.png)：一次回复20血量。
-- [x] 医疗箱![medkit](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Med/medkit.png)：一次回复全部血量。
-- [x] 肾上腺素![adrenaline](https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Med/adrenaline.png)：一次回复10血量，持续5秒，并且获得50%速度加成。
+- [x] 绷带![bandage](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Med/bandage.png)：一次回复20血量。
+- [x] 医疗箱![medkit](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Med/medkit.png)：一次回复全部血量。
+- [x] 肾上腺素![adrenaline](https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Med/adrenaline.png)：一次回复10血量，持续5秒，并且获得50%速度加成。
 
 ### 需求点7：用户体验（20%）
 
@@ -76,8 +76,8 @@ Welcome to the Qt_2D_Game wiki!
 
 ### 需求点8：护甲系统（额外5%）
 
-- [x] 轻甲：<img src="https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Armors/FlamebreakerArmor/BotW_Flamebreaker_Armor_Icon.png" alt="BotW_Flamebreaker_Armor_Icon" style="zoom:33%;" />对拳头免疫，小刀可以减免50%伤害。
-- [x] 防弹衣：<img src="https://github.com/Legend37/Qt_2D_Game/blob/main/assets/Items/Armors/bodyarmor.png" alt="bodyarmor" style="zoom:33%;" />减免30%子弹伤害，有100点耐久显示在HP下方。
+- [x] 轻甲：<img src="https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Armors/FlamebreakerArmor/BotW_Flamebreaker_Armor_Icon.png" alt="BotW_Flamebreaker_Armor_Icon" style="zoom:33%;" />对拳头免疫，小刀可以减免50%伤害。
+- [x] 防弹衣：<img src="https://raw.githubusercontent.com/Legend37/Qt_2D_Game/main/assets/Items/Armors/bodyarmor.png" alt="bodyarmor" style="zoom:33%;" />减免30%子弹伤害，有100点耐久显示在HP下方。
 
 
 ## 四、引用代码出处
